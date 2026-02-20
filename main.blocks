@@ -1,0 +1,37 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="rJsC~@jaz~P(n}(]A_|e">list</variable><variable id="SP*N1!f2#^!h];tZ6Pq1">myImage</variable></variables><block type="pxt-on-start" id="bk,Ai]r4i,}SuJYEuJ~f" x="234" y="-149"><statement name="HANDLER"><block type="function_call" id="Hmr9VA8ov)+_y|4nIpj2"><mutation name="pattern" functionid="Z1F$v{(vve?NfCs=lS)*"></mutation><next><block type="function_call" id="1Trg~;*8Z8Pq9aRww2rE"><mutation name="Roll Dice" functionid="PPi6^)ev~*A]6alEFhO;"></mutation></block></next></block></statement></block><block type="device_gesture_event" id="OQ+*dT)[$TRy|ecv_U[m" x="0" y="0"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="function_call" id="~P1d~0%6):KlQmDpPwVd"><mutation name="Roll Dice" functionid="PPi6^)ev~*A]6alEFhO;"></mutation></block></statement></block><block type="function_definition" id="wjsOXH.r2B_$jT*}nmW?" x="423" y="43"><mutation name="pattern" functionid="Z1F$v{(vve?NfCs=lS)*"></mutation><field name="function_name">pattern</field><statement name="STACK"><block type="variables_set" id="VjwJ=2{wopa`52Q3:jUJ"><field name="VAR" id="rJsC~@jaz~P(n}(]A_|e">list</field><value name="VALUE"><block type="lists_create_with" id="|GK@m=HEgU#Rc9pH=~d^" inline="false"><mutation items="6" horizontalafter="3"></mutation><value name="ADD0"><shadow type="math_number" id="Z0[Y|p@NKl?BnJ4G/+2g"><field name="NUM">0</field></shadow><block type="device_build_image" id="cx)g=[];$chd~[?Hex@V"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . # . . 
+        . . . . . 
+        . . . . .
+        `</field></block></value><value name="ADD1"><shadow type="math_number" id="Q1s|NX.+Gb#Cb66_x3K^"><field name="NUM">1</field></shadow><block type="device_build_image" id="r4NI)WIHvbrpU,$W*jgv"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . . . . .
+        `</field></block></value><value name="ADD2"><shadow type="math_number" id="A@;q}QfE1ko!KM~,I6s~"><field name="NUM">0</field></shadow><block type="device_build_image" id="CN{tfoM:7`OPgepKG@M)"><field name="LEDS">`
+        . . . . . 
+        . # . . . 
+        . . # . . 
+        . . . # . 
+        . . . . .
+        `</field></block></value><value name="ADD3"><shadow type="math_number" id="_i=Qc|gA4._$Db}8liQu"><field name="NUM">0</field></shadow><block type="device_build_image" id="[sH$FIZcM`Lct7a:f}[u"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # . # . 
+        . . . . .
+        `</field></block></value><value name="ADD4"><shadow type="math_number" id="x}Fj0?/v#;j-CuiauH19"><field name="NUM">0</field></shadow><block type="device_build_image" id="1Z%*${!eu?u`V,5%}}nJ"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . # . . 
+        . # . # . 
+        . . . . .
+        `</field></block></value><value name="ADD5"><shadow type="math_number" id=":*sf#5G(klPCF3P[SL9B"><field name="NUM">0</field></shadow><block type="device_build_image" id="bQ$,TS[uLois@[U)]](_"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . # . # . 
+        . # . # . 
+        . . . . .
+        `</field></block></value></block></value></block></statement></block><block type="function_definition" id="`s^YltdAydl:Rt1O8w@_" x="-366" y="136"><mutation name="Roll Dice" functionid="PPi6^)ev~*A]6alEFhO;"></mutation><field name="function_name">Roll Dice</field><statement name="STACK"><block type="device_show_image_offset" id="iI~1JGzR?,|s(x_/iK|+"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="sprite"><block type="lists_index_get" id="uxI,WHJ--EQCa6aZS832"><value name="LIST"><block type="variables_get" id=":C]OkElPd1noET,]$0j?"><field name="VAR" id="rJsC~@jaz~P(n}(]A_|e">list</field></block></value><value name="INDEX"><shadow type="math_number" id="Iqk0*rWm9S69Y}TvY,8h"><field name="NUM">0</field></shadow><block type="device_random" id="[faJl.d47NkA+F0xOPE*"><value name="min"><shadow type="math_number" id="f:b$.q2{aKUiDSMfE=o!"><field name="NUM">0</field></shadow></value><value name="limit"><shadow type="math_number" id="g,2AdX2bgHi,I~1]SJ~6"><field name="NUM">5</field></shadow></value></block></value></block></value><value name="offset"><shadow type="math_number" id="6,_rw]fG.f`sp.8,U,an"><field name="NUM">0</field></shadow></value><value name="interval"><shadow type="math_number" id="-:,+/`~mutKA*D,Pg1W|"><field name="NUM">400</field></shadow></value></block></statement></block></xml>
